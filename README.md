@@ -1,1 +1,0 @@
-# noorii.github.io
